@@ -145,7 +145,7 @@
         android:layout_marginBottom="60dp"
         android:clickable="true"
         android:contentDescription="button_view_pin"
-        android:src="@drawable/baseline_article_24"
+        android:focusable="true" android:src="@drawable/baseline_article_24"
         app:backgroundTint="#9FF0FA"
         app:layout_constraintBottom_toBottomOf="@+id/map_View"
         app:layout_constraintEnd_toEndOf="parent"
